@@ -1,0 +1,32 @@
+npm install express nodemon socket.io multer axios sqlite3
+npm install --save-dev nodemon
+
+rutas para enviar datos
+Post = http://localhost:3001/metatron/Empresa
+Put = http://localhost:3001/metatron/Empresa/2
+
+ORDEN DE CARPETAS
+mi-proyecto-node/
+├── src/
+│   ├── config/
+│   │   └── database.js
+│   ├── controllers/
+│   │   └── api.controller.js
+│   ├── middlewares/
+│   │   └── upload.js
+│   ├── models/
+│   │   └── user.model.js
+│   ├── routes/
+│   │   └── api.routes.js
+│   ├── public/
+│   │   ├── css/
+│   │   │   └── style.css
+│   │   └── js/
+│   │       └── client.js
+│   ├── uploads/
+│   ├── views/
+│   │   └── index.html
+│   └── app.js
+├── .gitignore
+├── package.json
+└── README.md
